@@ -1,10 +1,8 @@
-
 import react from '@vitejs/plugin-react'
 import { defineConfig } from 'vite'
 
-// https://vite.dev/config/
 export default defineConfig({
-  base: '/Tic-Tac-Toe/',
+  base: process.env.NETLIFY ? '/' : '/Tic-Tac-Toe/',
   devtools: {
     apply: 'serve',
   },
